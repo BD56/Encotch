@@ -1,0 +1,17 @@
+# Artefacts de build
+.build/
+.build_clean/
+Encotch.app/
+
+# macOS / divers
+.DS_Store
+.Rhistory
+
+# Outils / config locale
+.claude/
+.swiftpm/
+
+# Notes privées (hors dépôt)
+IDEES.md
+references-concurrents.html
+references-concurrents.md
